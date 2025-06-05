@@ -12,10 +12,8 @@ only) |
 Craigslist automation project |
 | `cl` | ~/Development/work-projects/craigslist-reposter | Short alias for 
 craigslist |
-| `kellar` | ~/Development/work-projects/inventory-system-audit | Kellar 
+| `audit` | ~/Development/work-projects/inventory-system-audit | Kellar 
 inventory audit project |
-| `audit` | ~/Development/work-projects/inventory-system-audit | Short 
-alias for kellar |
 
 ## Craigslist Automation
 | Alias | Command | Purpose |

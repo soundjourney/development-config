@@ -1,0 +1,77 @@
+# Craigslist Automation Suite
+
+## Overview
+Professional automation toolkit for Craigslist posting, editing, and session management with advanced anti-detection features and business intelligence integration.
+
+## Core Components
+
+### Automation Scripts
+- **repost.js**: Multi-location posting with Airtable integration and daily quota management
+- **edit.js**: Price/description/title editing with human-like pacing and session support
+- **authorize_sessions.js**: Session authentication and management for multiple accounts
+- **edit_images.js**: Bulk image processing and optimization
+- **update-new-cl-posts.js**: Post-publication data synchronization
+
+### Anti-Detection Features
+- **Human Typing Simulation**: Randomized keystroke timing (80-200ms per character)
+- **Variable Delays**: Random wait periods between actions (0.8-15 seconds)
+- **Realistic Browser Configuration**: Proper user agent strings and automation flag removal
+- **Natural Interaction Patterns**: Mouse movements, scrolling, and form interaction simulation
+
+### Business Intelligence Integration
+- **Airtable Synchronization**: Automated field updates (total_cl_posts, date_first_posted)
+- **CSV Logging**: Comprehensive local data tracking with timestamps
+- **Daily Quota Management**: Intelligent posting limits to prevent violations
+- **Duplicate Prevention**: Smart checking to avoid reposting conflicts
+
+## Project Structure
+```
+craigslist-reposter/
+├── scripts/               # Automation tools
+│   ├── repost.js         # Main posting automation
+│   ├── edit.js           # Listing editor with pacing
+│   ├── auth.js           # Session management
+│   └── [other tools]
+├── input/                # CSV configuration files
+│   ├── reposts.csv       # Posting queue data
+│   ├── edit.csv          # Edit instructions
+│   └── zipcodes.csv      # Location targeting
+├── session/              # Authentication storage
+│   ├── craigslist-a.json # Session A credentials
+│   └── craigslist-b.json # Session B credentials
+├── logs/                 # Operation tracking
+└── package.json          # Professional npm scripts
+```
+
+## Professional npm Scripts
+- **`npm run repost-a/b`**: Execute posting with specific session
+- **`npm run edit`**: Launch price/content editor
+- **`npm run auth`**: Authenticate and refresh sessions
+- **`npm run clean-logs`**: Clear operation logs
+- **`npm run backup-logs`**: Archive historical data
+- **`npm run validate-env`**: Environment configuration check
+
+## Advanced Features
+
+### Session Management
+- **Multi-Account Support**: Separate authentication for different accounts
+- **Session Persistence**: Secure storage of authentication states
+- **Automatic Refresh**: Session validation and renewal workflows
+
+### Error Handling & Recovery
+- **Payment Failure Detection**: Credit card issue identification with script termination
+- **Page Structure Analysis**: Adaptive element selection with fallback strategies
+- **Comprehensive Logging**: Detailed operation tracking for troubleshooting
+
+### Data Management
+- **Environment Variables**: Secure credential handling via .env files
+- **CSV Processing**: Robust data parsing with error validation
+- **Airtable API Integration**: Professional database connectivity with rate limiting
+
+## Operational Excellence
+- **Rate Limiting**: Configurable delays to respect platform policies
+- **Monitoring**: Success/failure tracking with performance metrics
+- **Documentation**: Comprehensive README and usage instructions
+- **Version Control**: Professional Git workflow with meaningful commits
+
+This suite provides enterprise-grade automation capabilities while maintaining operational security and compliance with platform terms of service through sophisticated anti-detection measures.

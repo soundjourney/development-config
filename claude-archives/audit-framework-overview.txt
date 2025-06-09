@@ -1,0 +1,64 @@
+# Audit Framework Overview
+
+## Project Structure
+Enterprise-grade framework for systematic documentation of complex business systems built on Airtable, Zapier, and Glide platforms.
+
+## Core Components
+
+### Documentation Templates
+- **Airtable Schema Template**: Comprehensive field analysis, relationships, validation rules, and data quality assessment
+- **Zapier Workflow Template**: Trigger documentation, action mapping, error handling, and performance metrics
+- **Glide Interface Template**: User experience analysis, component mapping, and functionality documentation
+
+### Data Export System
+- **Automated Airtable Export**: Schema extraction, sample data collection, relationship mapping with rate limiting
+- **Environment Management**: Secure credential handling with .env templates
+- **Output Organization**: Structured JSON exports with timestamps and metadata
+
+### Project Organization
+```
+inventory-system-audit/
+├── docs/
+│   ├── schemas/           # Table documentation
+│   ├── workflows/         # Process documentation  
+│   ├── analysis/          # Findings and recommendations
+│   └── templates/         # Standardized documentation templates
+├── data/
+│   ├── airtable-exports/  # Raw exported data
+│   ├── samples/           # Sample datasets
+│   └── processed/         # Analyzed data
+├── scripts/
+│   ├── data-export/       # Automated extraction tools
+│   ├── analysis/          # Data processing scripts
+│   └── automation/        # Workflow automation
+├── automation/
+│   ├── zapier/           # Zapier workflow documentation
+│   ├── glide/            # Glide interface analysis
+│   └── workflows/        # Cross-platform process maps
+└── reports/
+    ├── templates/        # Report templates
+    ├── executive/        # Executive summaries
+    └── technical/        # Technical documentation
+```
+
+## Automation Features
+- **npm Scripts**: `export:airtable`, `audit:start`, `clean:exports`, `backup:data`
+- **Environment Validation**: Automated credential and dependency checking
+- **Data Processing**: CSV parsing, Excel handling, JSON transformation
+- **Version Control**: Git integration for collaborative documentation
+
+## Key Capabilities
+- Systematic multi-platform system documentation
+- Automated data extraction and schema analysis
+- Standardized reporting and presentation formats
+- Cross-platform workflow mapping and optimization
+- Professional audit trail and version management
+
+## Use Cases
+- Complex business system audits
+- Technology stack documentation
+- Process optimization analysis
+- System migration planning
+- Compliance and governance reviews
+
+This framework scales from single-system audits to comprehensive enterprise technology assessments while maintaining consistent documentation standards and professional deliverable quality.

@@ -1,0 +1,4 @@
+* system (set by /Users/soundjourney/.pyenv/version)
+  3.10.13
+  3.10.13/envs/whisper-env
+  whisper-env --> /Users/soundjourney/.pyenv/versions/3.10.13/envs/whisper-env

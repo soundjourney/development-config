@@ -1,0 +1,11 @@
+# =========================================
+# Zsh loader (keep this file small/portable)
+# =========================================
+
+for f in \
+  "$HOME/.config/zsh/env.zsh" \
+  "$HOME/.config/zsh/aliases.zsh" \
+  "$HOME/.config/zsh/functions.zsh"
+do
+  [ -f "$f" ] && source "$f"
+done

@@ -1,0 +1,10 @@
+9c04828 fix: resolve KELLAR_STATE_DIR merge conflict — keep comment, both sides added export
+2f94156 feat: add KELLAR_STATE_DIR export, fix newline
+c7b9fff Merge branch 'main' of github.com:soundjourney/dotfiles
+138b443 chore: add KELLAR_STATE_DIR export for craigslist-reposter state dir
+16aa6d8 feat: add development-config to pullall and commitall via targeted find path
+e975d0a fix: suppress xtrace in pullall, use pattern match for Already up to date
+3bafc52 sync: 2026-06-23
+85640f5 feat: add `auth` craigslist alias; dedupe craigslist alias block
+4fcba79 refactor: rename photo-sort alias to psort
+804be05 fix: update claude dirty repo hint to reference commitall command

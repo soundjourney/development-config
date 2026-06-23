@@ -1,0 +1,25 @@
+# Git remotes — iMac 2026-06-23
+
+## the-office
+origin	git@github.com:soundjourney/the-office.git (fetch)
+origin	git@github.com:soundjourney/the-office.git (push)
+
+## auction-poller
+origin	git@github-kellar:kellarequipment/auction-poller.git (fetch)
+origin	git@github-kellar:kellarequipment/auction-poller.git (push)
+
+## craigslist-reposter
+origin	git@github-work:kellarequipment/craigslist-reposter.git (fetch)
+origin	git@github-work:kellarequipment/craigslist-reposter.git (push)
+
+## inventory-system-audit
+origin	git@github-work:kellarequipment/inventory-system-audit.git (fetch)
+origin	git@github-work:kellarequipment/inventory-system-audit.git (push)
+
+## kellar-automation
+origin	git@github-kellar:kellarequipment/kellar-automation.git (fetch)
+origin	git@github-kellar:kellarequipment/kellar-automation.git (push)
+
+## kellar-doc-2
+origin	git@github-kellar:kellarequipment/kellar-doc-2.git (fetch)
+origin	git@github-kellar:kellarequipment/kellar-doc-2.git (push)

@@ -1,0 +1,94 @@
+tap "nextdns/tap"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
+# Command-line interface for SQLite
+brew "sqlite"
+# Clone of cat(1) with syntax highlighting and Git integration
+brew "bat"
+# Cross-platform make
+brew "cmake"
+# Container runtimes on MacOS (and Linux) with minimal setup
+brew "colima"
+# Load/unload environment variables based on $PWD
+brew "direnv"
+# Pack, ship and run any application as a lightweight container
+brew "docker"
+# Isolated development environments using Docker
+brew "docker-compose"
+# CLI for interacting with Doppler secrets and configuration
+brew "doppler"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GitHub command-line tool
+brew "gh"
+# Distributed revision control system
+brew "git"
+# Syntax-highlighting pager for git and diff output
+brew "git-delta"
+# Quickly rewrite git repository history
+brew "git-filter-repo"
+# Improved top (interactive process viewer)
+brew "htop"
+# User-friendly cURL replacement (command-line HTTP client)
+brew "httpie"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
+# Utility for directing compilation
+brew "make"
+# Polyglot runtime manager (asdf rust clone)
+brew "mise"
+# Object-relational database system
+brew "postgresql@17", link: true
+# Python version management
+brew "pyenv"
+# Pyenv plugin to manage virtualenv
+brew "pyenv-virtualenv"
+# Persistent key-value database, with built-in net interface
+brew "redis"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# Open source continuous file synchronization application
+brew "syncthing", restart_service: :changed
+# Display directories as trees (with optional color/HTML output)
+brew "tree"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
+# Internet file retriever
+brew "wget"
+# Port of OpenAI's Whisper model in C/C++
+brew "whisper-cpp"
+# Shell extension to navigate your filesystem faster
+brew "zoxide"
+# AI dictation app
+cask "amical"
+# Automated testing of webapps for Google Chrome
+cask "chromedriver"
+# Set of tools to manage resources and applications hosted on Google Cloud
+cask "gcloud-cli"
+# Terminal emulator as alternative to Apple's Terminal app
+cask "iterm2"
+# Open-source code editor
+cask "visual-studio-code"
+vscode "anthropic.claude-code"
+vscode "bierner.markdown-mermaid"
+vscode "davidanson.vscode-markdownlint"
+vscode "docsmsft.docs-article-templates"
+vscode "docsmsft.docs-authoring-pack"
+vscode "docsmsft.docs-images"
+vscode "docsmsft.docs-markdown"
+vscode "docsmsft.docs-preview"
+vscode "docsmsft.docs-scaffolding"
+vscode "docsmsft.docs-yaml"
+vscode "learningengineeringoperations.learn-training-ai-assistant"
+vscode "ms-dotnettools.vscode-dotnet-runtime"
+vscode "redhat.vscode-yaml"
+vscode "yzane.markdown-pdf"
+go "cmd/go"
+go "cmd/gofmt"
+cargo "eza"
+npm "@mermaid-js/mermaid-cli"
+npm "@modelcontextprotocol/server-gdrive"
+npm "corepack"
+npm "gcp-oauth.keys.json"

@@ -1,0 +1,14 @@
+anthropic.claude-code
+bierner.markdown-mermaid
+davidanson.vscode-markdownlint
+docsmsft.docs-article-templates
+docsmsft.docs-authoring-pack
+docsmsft.docs-images
+docsmsft.docs-markdown
+docsmsft.docs-preview
+docsmsft.docs-scaffolding
+docsmsft.docs-yaml
+learningengineeringoperations.learn-training-ai-assistant
+ms-dotnettools.vscode-dotnet-runtime
+redhat.vscode-yaml
+yzane.markdown-pdf

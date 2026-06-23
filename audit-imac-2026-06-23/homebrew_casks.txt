@@ -1,0 +1,5 @@
+amical
+chromedriver
+gcloud-cli
+iterm2
+visual-studio-code

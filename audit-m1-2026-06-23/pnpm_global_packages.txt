@@ -1,0 +1,9 @@
+Legend: production dependency, optional only, dev only
+
+/Users/soundjourney/Library/pnpm/global/5
+│
+│   dependencies:
+├── @wonderwhy-er/desktop-commander@0.2.41
+└── mcp-shell@0.1.3
+
+2 packages

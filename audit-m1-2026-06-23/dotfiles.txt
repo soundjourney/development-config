@@ -1,0 +1,17 @@
+Dotfiles repo: ~/.dotfiles
+Symlinks:
+.rw-r--r--@ 1.0k soundjourney  8 Jun 08:52 /Users/soundjourney/.gitconfig
+.rw-r--r--@  477 soundjourney  8 Jun 08:52 /Users/soundjourney/.gitignore_global
+lrwxr-xr-x     - soundjourney 28 Apr 10:26 /Users/soundjourney/.zshrc -> /Users/soundjourney/.dotfiles/.zshrc
+
+Dotfiles git log (last 5):
+e975d0a fix: suppress xtrace in pullall, use pattern match for Already up to date
+3bafc52 sync: 2026-06-23
+85640f5 feat: add `auth` craigslist alias; dedupe craigslist alias block
+4fcba79 refactor: rename photo-sort alias to psort
+804be05 fix: update claude dirty repo hint to reference commitall command
+
+Dotfiles contents:
+bootstrap.sh
+Brewfile
+package-lock.json

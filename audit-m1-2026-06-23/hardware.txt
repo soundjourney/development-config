@@ -1,0 +1,17 @@
+Hardware:
+
+    Hardware Overview:
+
+      Model Name: MacBook Pro
+      Model Identifier: MacBookPro18,1
+      Model Number: Z14W00105LL/A
+      Chip: Apple M1 Pro
+      Total Number of Cores: 10 (8 performance and 2 efficiency)
+      Memory: 32 GB
+      System Firmware Version: 11881.140.96
+      OS Loader Version: 11881.140.96
+      Serial Number (system): LYJTVFQ1W0
+      Hardware UUID: 272BFEAA-361C-58E3-A05E-3521823B5494
+      Provisioning UDID: 00006000-000829013406801E
+      Activation Lock Status: Disabled
+
